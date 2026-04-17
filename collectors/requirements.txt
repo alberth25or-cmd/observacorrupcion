@@ -1,0 +1,11 @@
+# Colectores de datos públicos - Observa Corrupción
+requests>=2.31.0
+httpx>=0.25.0
+pandas>=2.1.0
+polars>=0.19.0
+python-dotenv>=1.0.0
+psycopg[binary,pool]>=3.1.0
+pyarrow>=14.0.0
+tenacity>=8.2.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0

@@ -1,0 +1,16 @@
+# Backend Observa Corrupción - FastAPI
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+python-dotenv>=1.0.0
+psycopg[binary,pool]>=3.1.0
+sqlalchemy>=2.0.0
+alembic>=1.13.0
+neo4j>=5.15.0
+pandas>=2.1.0
+polars>=0.19.0
+httpx>=0.25.0
+openai>=1.10.0
+reportlab>=4.0.0
+python-multipart>=0.0.6

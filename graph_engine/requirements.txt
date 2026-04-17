@@ -1,0 +1,7 @@
+# Motor de grafos y detección de patrones
+neo4j>=5.15.0
+pandas>=2.1.0
+polars>=0.19.0
+psycopg[binary]>=3.1.0
+python-dotenv>=1.0.0
+networkx>=3.2.0
